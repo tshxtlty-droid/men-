@@ -1,0 +1,17 @@
+{
+  "categories": {
+    "Kampanya": { "tr": "Kampanya", "en": "Campaign", "ru": "Акция" },
+    "Frozen": { "tr": "Frozen", "en": "Frozen", "ru": "Фрозен" },
+    "Soğuk İçecekler": { "tr": "Soğuk İçecekler", "en": "Cold Drinks", "ru": "Холодные напитки" },
+    "Lumi Özel": { "tr": "Lumi Özel", "en": "Lumi Special", "ru": "Специальное Lumi" },
+    "Kokteyller": { "tr": "Kokteyller", "en": "Cocktails", "ru": "Коктейли" },
+    "Atıştırmalıklar": { "tr": "Atıştırmalıklar", "en": "Snacks", "ru": "Закуски" },
+    "Tatlılar": { "tr": "Tatlılar", "en": "Desserts", "ru": "Десерты" },
+    "Sıcak Kahveler": { "tr": "Sıcak Kahveler", "en": "Hot Coffees", "ru": "Горячий кофе" },
+    "Soğuk Kahveler": { "tr": "Soğuk Kahveler", "en": "Cold Coffees", "ru": "Холодный кофе" },
+    "Geleneksel Kahveler": { "tr": "Geleneksel Kahveler", "en": "Traditional Coffees", "ru": "Традиционный кофе" },
+    "Sıcak İçecekler": { "tr": "Sıcak İçecekler", "en": "Hot Drinks", "ru": "Горячие напитки" },
+    "Bitki Çayları": { "tr": "Bitki Çayları", "en": "Herbal Teas", "ru": "Травяные чаи" },
+    "Milkshake": { "tr": "Milkshake", "en": "Milkshake", "ru": "Милкшейк" }
+  }
+}

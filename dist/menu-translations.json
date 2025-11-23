@@ -1,0 +1,12 @@
+{
+  "Karpuz Çilek Frozen": {
+    "tr": {"name": "Karpuz Çilek Frozen", "description": "Karpuz ve çilek püresi ile hazırlanan serinletici frozen.", "detailedDescription": "Taptaze karpuz ve çilek püresinin doğal canlılığıyla hazırlanan bu frozen, sıcak günlerde ferah bir mola sunmak için sevgi ve profesyonellikle hazırlanır."},
+    "en": {"name": "Watermelon Strawberry Frozen", "description": "Refreshing frozen made with watermelon and strawberry puree.", "detailedDescription": "Prepared with the natural freshness of watermelon and strawberry puree, this frozen drink is crafted with love and professionalism to offer a refreshing break on hot days."},
+    "ru": {"name": "Арбузно-клубничный фрозен", "description": "Освежающий фрозен из арбузного и клубничного пюре.", "detailedDescription": "Освежающий фрозен из арбузного и клубничного пюре, приготовленный с любовью и профессионализмом для жарких дней."}
+  },
+  "Çilek Frozen": {
+    "tr": {"name": "Çilek Frozen", "description": "Taze çilek püresi ve buz ile yapılmış ferah içecek.", "detailedDescription": "Özenle seçilen çileklerin pürüzsüz püresiyle hazırlanan bu frozen, tatlı ve ferah lezzet arayanlar için hassasiyet ve sevgiyle hazırlanmış bir yaz klasiğidir."},
+    "en": {"name": "Strawberry Frozen", "description": "Refreshing drink made with fresh strawberry puree and ice.", "detailedDescription": "A summer classic made with smooth strawberry puree, prepared with care, love and a touch of sweetness."},
+    "ru": {"name": "Клубничный фрозен", "description": "Освежающий напиток из свежего клубничного пюре и льда.", "detailedDescription": "Классический летний фрозен, приготовленный из нежного клубничного пюре с заботой и теплом."}
+  }
+}
